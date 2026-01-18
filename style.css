@@ -1,0 +1,86 @@
+/* ====== Body & Fonts ====== */
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b); /* Dark gradient background */
+  color: #ffffff;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* ====== Heading ====== */
+h1 {
+  color: #38bdf8; /* Sky blue heading */
+  margin-top: 40px;
+  font-size: 40px;
+}
+
+h2, h3 {
+  color: #facc15; /* Yellow for balance & referral headings */
+  margin-top: 20px;
+}
+
+/* ====== Balance Display ====== */
+#balance {
+  font-size: 24px;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+/* ====== Game Button ====== */
+#game button {
+  padding: 20px 40px;
+  font-size: 22px;
+  background: #22c55e; /* Green button */
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#game button:hover {
+  background: #16a34a;
+  transform: scale(1.05);
+}
+
+/* ====== Watch Ad Button ====== */
+#afterGame button {
+  padding: 15px 30px;
+  font-size: 18px;
+  background: #facc15; /* Yellow button */
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#afterGame button:hover {
+  background: #eab308;
+  transform: scale(1.05);
+}
+
+/* ====== Referral Input ====== */
+input#refLink {
+  width: 80%;
+  padding: 10px;
+  margin-top: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #94a3b8; /* light border */
+  text-align: center;
+  background: #1e293b; /* dark input background */
+  color: #ffffff;
+}
+
+/* ====== Score & Timer ====== */
+#score, #time {
+  font-weight: bold;
+  font-size: 22px;
+}
+
+/* ====== Messages ====== */
+#msg {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #f87171; /* Red message for alert */
+}

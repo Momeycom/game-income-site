@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Game & Earn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎮 Play Game & Earn</h1>
+
+<div id="balance">💰 Coins: <span id="coins">0</span></div>
+
+<div id="game">
+  <p>⏱ Time: <span id="time">15</span></p>
+  <p>⭐ Score: <span id="score">0</span></p>
+  <button onclick="tap()">TAP</button>
+</div>
+
+<div id="afterGame" style="display:none;">
+  <h2>Game Over</h2>
+  <button onclick="watchAd()">▶ Watch Ad & Earn</button>
+  <p id="msg"></p>
+</div>
+
+<h3>Your Referral Link</h3>
+<input id="refLink" readonly>
+
+<script src="script.js"></script>
+</body>
+</html>
